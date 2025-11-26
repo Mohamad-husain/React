@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/React/static/css/main.30b73a3e.css",
+    "main.js": "/React/static/js/main.aa52ca42.js",
+    "static/js/453.311b3dbc.chunk.js": "/React/static/js/453.311b3dbc.chunk.js",
+    "static/media/contact-bg.jpg": "/React/static/media/contact-bg.7f76b659b2276087c34d.jpg",
+    "static/media/Product-Banner.jpg": "/React/static/media/Product-Banner.3b456b513ef2d5307233.jpg",
+    "static/media/bootstrap-icons.woff?": "/React/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/React/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/A--Caramel-small.png": "/React/static/media/A--Caramel-small.2c7fbd450597144dfcfd.png",
+    "static/media/Strawberry-Cheesecake-small.png": "/React/static/media/Strawberry-Cheesecake-small.a00d45ed5409a7b9a7ed.png",
+    "static/media/A--Cherries-small.png": "/React/static/media/A--Cherries-small.b2e22698a099c897f4df.png",
+    "static/media/roll-pic1-small.png": "/React/static/media/roll-pic1-small.62f6e5487a3e29da3f23.png",
+    "static/media/c-chocolate-Small.png": "/React/static/media/c-chocolate-Small.fc6db7666ce105a040da.png",
+    "static/media/c-hazelnut-Small.png": "/React/static/media/c-hazelnut-Small.0b6c42eee7df2f5938de.png",
+    "static/media/Scoops-small.png": "/React/static/media/Scoops-small.32b0f330677edf85e79f.png",
+    "static/media/Arz-cream-(Strawberry-Cheesecake)-Small.png": "/React/static/media/Arz-cream-(Strawberry-Cheesecake)-Small.c56fa3fb25718e00f6bd.png",
+    "static/media/c-cookies-small.png": "/React/static/media/c-cookies-small.9ba8f7863a4e01a0e724.png",
+    "static/media/A-caramel-small.png": "/React/static/media/A-caramel-small.fc021c0787f439022400.png",
+    "static/media/almonds-small.png": "/React/static/media/almonds-small.1cdc9a166b6c2f36fadd.png",
+    "static/media/strawberry-small.png": "/React/static/media/strawberry-small.61e961870e361bec3e19.png",
+    "static/media/chocolate-small-2.png": "/React/static/media/chocolate-small-2.4e80e7aec73e8c7a317a.png",
+    "index.html": "/React/index.html",
+    "main.30b73a3e.css.map": "/React/static/css/main.30b73a3e.css.map",
+    "main.aa52ca42.js.map": "/React/static/js/main.aa52ca42.js.map",
+    "453.311b3dbc.chunk.js.map": "/React/static/js/453.311b3dbc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30b73a3e.css",
+    "static/js/main.aa52ca42.js"
+  ]
+}
