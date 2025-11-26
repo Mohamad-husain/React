@@ -1,0 +1,142 @@
+.arz-header {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.arz-header-top {
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    display: grid;
+    grid-template-columns: 0.7fr auto 0.7fr;
+    align-items: center;
+}
+
+.arz-logo-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    padding-right: 40px;
+}
+
+.arz-logo {
+    height: 90px;
+    object-fit: contain;
+}
+
+.arz-navbar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+}
+
+.arz-navbar a {
+    text-decoration: none;
+    color: #004b9b;
+    font-size: 18px;
+    position: relative;
+    white-space: nowrap;
+}
+
+.arz-navbar a:hover {
+    color: #f36c21;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.drop-btn {
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 35px;
+    right: 0;
+    background: #003e80;
+    display: none;
+    flex-direction: column;
+    min-width: 160px;
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+.dropdown-menu a {
+    padding: 10px 15px;
+    display: block;
+    color: #ce9f06;
+    font-size: 16px;
+}
+
+.dropdown-menu a:hover {
+    background: #f7f7f7;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: flex;
+}
+
+.arz-left {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    padding-left: 40px;
+    align-self: start;
+}
+
+.arz-left .eng {
+    color: #004b9b;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.social-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.social-icon.fb {
+    border-color: #004b9b;
+    color: #004b9b;
+}
+
+.social-icon.insta {
+    border-color: #f36c21;
+    color: #f36c21;
+}
+
+.social-icon.fb:hover {
+    background-color: #004b9b;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.social-icon.insta:hover {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+
+@media (max-width: 768px) {
+    .arz-header-top {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .arz-navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
